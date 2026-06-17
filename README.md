@@ -64,20 +64,6 @@ The ALU performs arithmetic, logical, comparison, and shift operations while gen
 | C | 1-bit |
 | V | 1-bit |
 
----
-
-## Simulation Results
-
-### Output Log
-
-![Output](output.png)
-
-### Waveform
-
-![Waveform](waveform.png)
-
----
-
 ## Learning Outcomes
 
 - Verilog HDL Coding
